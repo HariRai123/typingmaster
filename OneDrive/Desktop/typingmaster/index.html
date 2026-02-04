@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Typing Master</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+    <h1>Typing Master</h1>
+
+    <div id="header">
+        <div id="info">
+            <div id="stats">
+                <div>WPM: 0</div>
+                <div>Accuracy: 100%</div>
+                <div>Time: 0s</div>
+            </div>
+            <div id="highScore">High Score: 0 WPM</div>
+        </div>
+
+        <div id="controls">
+            <select id="difficulty">
+                <option value="easy">Easy</option>
+                <option value="medium">Medium</option>
+                <option value="hard">Hard</option>
+            </select>
+
+            <select id="timer">
+                <option value="30">30s</option>
+                <option value="60">60s</option>
+            </select>
+
+            <button id="newGame">New Game</button>
+        </div>
+    </div>
+
+    <div id="game">
+        <div id="words"></div>
+    </div>
+
+    <div id="analytics">
+        <h3>Mistake Analytics</h3>
+        <div id="mistakes"></div>
+    </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

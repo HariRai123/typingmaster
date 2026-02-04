@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@300..700&display=swap');
+
+:root {
+    --bg: #333;
+    --primary: #fd4;
+    --correct: #4caf50;
+    --incorrect: #f44336;
+}
+
+body {
+    font-family: 'Roboto Mono', monospace;
+    background: var(--bg);
+    color: white;
+    font-size: 1.2rem;
+}
+
+main {
+    width: 800px;
+    margin: 30px auto;
+}
+
+h1 {
+    text-align: center;
+    color: var(--primary);
+}
+
+#header {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-bottom: 20px;
+}
+
+#controls {
+    text-align: right;
+}
+
+select, button {
+    padding: 6px 12px;
+    margin-left: 5px;
+    border-radius: 5px;
+    border: none;
+    background: rgba(255,255,255,.2);
+    color: white;
+}
+
+#game {
+    height: 140px;
+    overflow: hidden;
+    line-height: 35px;
+}
+
+.word {
+    display: inline-block;
+    margin-right: 8px;
+}
+
+.letter.correct { color: var(--correct); }
+.letter.incorrect { color: var(--incorrect); }
+
+.cursor {
+    display: inline-block;
+    width: 2px;
+    height: 1.3rem;
+    background: var(--primary);
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    50% { opacity: 0; }
+}
+
+#analytics {
+    margin-top: 20px;
+}
+
+#mistakes span {
+    margin-right: 10px;
+    color: var(--incorrect);
+}
